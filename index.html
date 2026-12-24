@@ -42,13 +42,18 @@ article h3{font-size:21px;margin:0 0 7px}
 article p{margin:0;color:var(--soft)}
 footer{border-top:1px solid var(--rule);color:var(--soft);font:13px/1.6 Arial,sans-serif;padding:22px 0}
 @media(max-width:700px){.wrap{padding:0 22px}.header-inner{align-items:flex-start;flex-direction:column;padding-top:17px;padding-bottom:17px;gap:12px}nav{gap:18px}main.wrap{padding:24px 18px 40px}.hero{padding:30px 24px}h1{font-size:40px}section{padding:24px;margin-top:20px}section h2{font-size:27px}}
+#education article{display:flex;gap:16px;align-items:baseline;justify-content:space-between;margin-bottom:20px}
+#education article:last-child{margin-bottom:0}
+#education .education-info{flex:1;min-width:0}
+#education .education-date{white-space:nowrap;font:14px/1.5 Arial,sans-serif;color:var(--soft)}
+@media(max-width:700px){#education article{flex-direction:column;gap:3px}#education .education-date{white-space:normal}}
 </style>
 </head>
 <body>
 <header>
 <div class="wrap header-inner">
 <a class="brand" href="#home">Meiyi Zhuang</a>
-<nav aria-label="Main navigation"><a href="#home">Home</a><a href="#research">Research Interests</a><a href="#publications">Publications</a></nav>
+<nav aria-label="Main navigation"><a href="#home">Home</a><a href="#education">Education</a><a href="#research">Research Interests</a><a href="#publications">Publications</a></nav>
 </div>
 </header>
 <main class="wrap">
@@ -60,6 +65,16 @@ footer{border-top:1px solid var(--rule);color:var(--soft);font:13px/1.6 Arial,sa
 <p class="job-market">I am currently on the 2026–2027 job market.</p>
 </div>
 </div>
+<section id="education">
+<h2>Education</h2>
+<article class="education-entry"><div class="education-info"><h3>University of Tsukuba</h3><p>Ph.D. in International Public Policy (expected)</p></div><p class="education-date">Apr 2024 – Jul 2027</p></article>
+<article class="education-entry"><div class="education-info"><h3>The University of Tokyo</h3><p>Research Student, Graduate School of Public Policy</p></div><p class="education-date">Oct 2022 – Mar 2024</p></article>
+<article class="education-entry"><div class="education-info"><h3>Northeast Normal University</h3><p>Japanese Language Training under the MEXT Scholarship</p></div><p class="education-date">Oct 2021 – Aug 2022</p></article>
+<article class="education-entry"><div class="education-info"><h3>Xi’an Jiaotong University</h3><p>M.A. in Applied Economics, Jinhe Center for Economic Research</p></div><p class="education-date">Sep 2018 – Jun 2021</p></article>
+<article class="education-entry"><div class="education-info"><h3>Waseda University</h3><p>Exchange Student, Graduate School of Economics</p></div><p class="education-date">Apr 2019 – Mar 2020</p></article>
+<article class="education-entry"><div class="education-info"><h3>Xi’an Jiaotong University</h3><p>B.S. in Mathematical Economics and Finance, Jinhe Center for Economic Research</p></div><p class="education-date">Aug 2014 – Jun 2018</p></article>
+<article class="education-entry"><div class="education-info"><h3>Columbia University</h3><p>Exchange Student</p></div><p class="education-date">Sep 2017 – Dec 2017</p></article>
+</section>
 <section id="research">
 <h2>Research Interests</h2>
 <article><h3>Satellite Remote Sensing and Economic Activity</h3><p>Using computer vision and image processing to construct structured datasets from satellite imagery, measure economic activity, and study regional economic development and post-disaster recovery.</p></article>
